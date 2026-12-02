@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafeneaua Boabe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="card">
+    <h1>☕ Cafeneaua Boabe</h1>
+    <p class="subtitle">Comandă cafea la pachet</p>
+    <div class="counter-label">Cești de cafea</div>
+    <div class="counter-controls">
+      <button id="btn-minus" class="btn-circle" disabled>−</button>
+      <span id="count">0</span>
+      <button id="btn-plus" class="btn-circle">+</button>
+    </div>
+    <div class="price-info">25 lei / ceașcă</div>
+    <div class="total-price">Total: <span id="total">0</span> lei</div>
+    <div id="msg-discount" class="badge badge-discount hidden">Reducere 10% de la 5 cești</div>
+    <div id="msg-max" class="badge badge-max hidden">Maximum 10 cești la o comandă</div>
+    <button id="btn-reset" class="btn-reset">Resetează</button>
+  </div>
+</body>
+</html>
